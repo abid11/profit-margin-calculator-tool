@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://profit-margin-calculator-tool.vercel.app/sitemap.xml
