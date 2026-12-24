@@ -1,0 +1,1 @@
+{"cleanUrls":false,"trailingSlash":false,"rewrites":[{"source":"/((?!sitemap.xml|robots.txt|googlee5165fe8e7df0405.html|ads.txt|favicon.ico).*)","destination":"/index.html"}]}
